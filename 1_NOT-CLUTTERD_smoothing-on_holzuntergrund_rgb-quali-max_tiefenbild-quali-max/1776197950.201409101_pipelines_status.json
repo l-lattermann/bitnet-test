@@ -1,0 +1,197 @@
+{
+    "pipelines": {
+        "0": {
+            "type": "rc_visard",
+            "ready": true,
+            "nodes": {
+                "rc_gev_server": {
+                    "status": {
+                        "status": "running",
+                        "timestamp": 1776197948.506811,
+                        "values": {
+                            "params_locked": "0",
+                            "streaming": "0",
+                            "packet_size": "516",
+                            "packet_resends": "0",
+                            "dropped_frames": "0",
+                            "sent_frames": "0",
+                            "user_defined_name": "",
+                            "application_ip": ""
+                        }
+                    }
+                },
+                "rc_camera": {
+                    "status": {
+                        "status": "running",
+                        "timestamp": 1776197948.9338992,
+                        "values": {
+                            "color": "1",
+                            "test": "0",
+                            "params_override_active": "0",
+                            "exp": "0.0153556",
+                            "gain": "0",
+                            "gamma": "1",
+                            "out1_reduction": "0",
+                            "brightness": "0.4",
+                            "fps": "25",
+                            "width": "1280",
+                            "height": "960",
+                            "focal": "0.862789",
+                            "baseline": "0.160053",
+                            "focal_length_scale_counter": "0",
+                            "focal_length_scale_value": "1",
+                            "selfcalib_offset": "0",
+                            "selfcalib_counter": "0"
+                        }
+                    }
+                },
+                "rc_collision_check": {
+                    "status": {
+                        "status": "idle",
+                        "timestamp": 1776197949.639885,
+                        "values": {}
+                    }
+                },
+                "rc_stereocalib": {
+                    "status": {
+                        "status": "running",
+                        "timestamp": 1775807092.0813577,
+                        "values": {}
+                    }
+                },
+                "rc_silhouettematch": {
+                    "status": {
+                        "status": "idle",
+                        "timestamp": 1776197949.449924,
+                        "values": {}
+                    }
+                },
+                "rc_hand_eye_calibration": {
+                    "status": {
+                        "status": "running",
+                        "timestamp": 1775807108.494309,
+                        "values": {}
+                    }
+                },
+                "rc_stereomatching": {
+                    "status": {
+                        "status": "running",
+                        "timestamp": 1776197949.581729,
+                        "values": {
+                            "time_matching": "0.097",
+                            "time_postprocessing": "0.044",
+                            "latency": "0.282",
+                            "fps": "1.9",
+                            "width": "1280",
+                            "height": "960",
+                            "mindepth": "0.4",
+                            "maxdepth": "1.3",
+                            "reduced_depth_range": "0"
+                        }
+                    }
+                },
+                "rc_load_carrier": {
+                    "status": {
+                        "status": "idle",
+                        "timestamp": 1776197949.6132157,
+                        "values": {
+                            "last_timestamp_processed": "1775829589.511896201",
+                            "load_carrier_detection_time": "0.015915505",
+                            "data_acquisition_time": "0.13002998600000001"
+                        }
+                    }
+                },
+                "rc_measure": {
+                    "status": {
+                        "status": "running",
+                        "timestamp": 1776197949.3772085,
+                        "values": {}
+                    }
+                },
+                "rc_april_tag_detect": {
+                    "status": {
+                        "status": "idle",
+                        "timestamp": 1776197948.6288247,
+                        "values": {
+                            "state": "IDLE"
+                        }
+                    }
+                },
+                "rc_qr_code_detect": {
+                    "status": {
+                        "status": "idle",
+                        "timestamp": 1776197949.5886445,
+                        "values": {
+                            "state": "IDLE"
+                        }
+                    }
+                },
+                "rc_camera_tl": {
+                    "status": {
+                        "status": "running",
+                        "timestamp": 1776197949.5602045,
+                        "values": {
+                            "device": "sensor0:02940904",
+                            "matching_devices": "unique",
+                            "supported": "1",
+                            "device_calibrated": "1",
+                            "device_supports_hdr": "1",
+                            "device_trigger_sources": "[]",
+                            "ready": "1",
+                            "supported_versions": ">= 21.04.0",
+                            "imu_available": "1",
+                            "calibration_supported": "1",
+                            "ip_address": "172.23.42.4",
+                            "model_name": "rc_visard 160c",
+                            "device_type": "rc_visard",
+                            "device_user_name": "",
+                            "device_version": "26.01.0",
+                            "device_serial": "02940904",
+                            "device_link_speed": "1000",
+                            "gev_packet_size": "9000",
+                            "connection_loss_total": "0",
+                            "complete_buffers_total": "9596371",
+                            "incomplete_buffers_total": "0",
+                            "image_receive_timeouts_total": "0",
+                            "current_reconnect_trial": "1",
+                            "image_latency": "0.151684",
+                            "device_time_offset_ms": "0"
+                        }
+                    }
+                },
+                "rc_iocontrol": {
+                    "status": {
+                        "status": "idle",
+                        "timestamp": 1776197947.1001534,
+                        "values": {}
+                    }
+                },
+                "rc_boxpick": {
+                    "status": {
+                        "status": "idle",
+                        "timestamp": 1776197949.0842,
+                        "values": {
+                            "state": "IDLE"
+                        }
+                    }
+                },
+                "rc_itempick": {
+                    "status": {
+                        "status": "idle",
+                        "timestamp": 1776197949.1244586,
+                        "values": {
+                            "state": "IDLE"
+                        }
+                    }
+                },
+                "rc_cadmatch": {
+                    "status": {
+                        "status": "idle",
+                        "timestamp": 1776197949.816689,
+                        "values": {}
+                    }
+                }
+            }
+        }
+    }
+}
